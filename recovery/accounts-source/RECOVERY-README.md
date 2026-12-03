@@ -6,7 +6,7 @@ Recovered from the preserved archive `TubeGenerator-Accounts-Preservation-202610
 - Original prototype/base commit: `e8192db024a7881491d00bc1112f62e8d15ceb00`
 - Original archive SHA-256: `ff7be8112ad88f1971eb222a7bb0f05919d0b55cd338011ade9f5030c50cc23d`
 - The source archive contains a Git history bundle and SHA-256 manifest for 120 project files; the original archive remains preserved in the user's ChatGPT Library.
-- This recovery snapshot is an isolated overlay under `recovery/accounts-source/`. It does not replace the existing Studio or Rendobar work.
+- This recovery snapshot is an isolated overlay under `recovery/accounts-source/`. It does not replace the existing Studio or Rendobar work. The existing server-only Rendobar adapter remains present unchanged from the branch's `feat/real-video-renderer-poc` base.
 - Runtime in the recovered release: Node.js 22.13+ with built-in `node:sqlite`, persistent writable local disk, and a Node server. It is not a Cloudflare Workers backend.
 - The recovered Accounts API is separate from video rendering. It contains no paid provider calls.
 
