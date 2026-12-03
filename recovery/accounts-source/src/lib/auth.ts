@@ -13,6 +13,7 @@ export async function loadSession(): Promise<User | null> {
 export async function signIn(email: string, password: string, signup = false) {
   const result=await apiRequest<{user:User}>(signup?'/api/auth/signup':'/api/auth/login',{method:'POST',body:JSON.stringify({email,password})});
   currentUser=result.user;
+  // Discard the old prototype's browser-only login flags.
   localStorage.removeItem('faceless-auth');localStorage.removeItem('faceless-email');
   return currentUser;
 }
